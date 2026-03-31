@@ -1,0 +1,28 @@
+{
+  "name": "packguard",
+  "version": "0.1.0",
+  "description": "Scan npm package contents for accidental secret and sensitive file leaks before publish.",
+  "type": "module",
+  "bin": {
+    "packguard": "./bin/packguard.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "npm",
+    "security",
+    "publish",
+    "cli",
+    "scanner"
+  ],
+  "license": "UNLICENSED"
+}
